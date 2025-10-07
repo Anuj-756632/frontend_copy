@@ -1,0 +1,133 @@
+.search-flights {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  padding-top: 80px; /* Adjust for fixed navbar */
+}
+
+.search-container {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+}
+
+.search-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: auto;
+}
+
+.form-row .form-group {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.form-row .form-group:last-child {
+  margin-right: 0;
+}
+
+.swap-container {
+  display: flex;
+  align-items: center;
+  margin: 0 20px;
+}
+
+.swap-button {
+  background: #f5576c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+  padding-right: 2px;
+}
+
+.swap-button:hover {
+  background: #e74c3c;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.search-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #f5576c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-button:hover {
+  background-color: #e74c3c;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.flights-results {
+  margin-top: 30px;
+}
+
+.flights-results h3 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.flights-results ul {
+  list-style: none;
+  padding: 0;
+}
+
+.flight-item {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+.flight-details {
+  color: #555;
+}
